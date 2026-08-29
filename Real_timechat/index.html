@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real-Time Chat App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Chat Header -->
+        <header class="chat-header">
+            <div>
+                <h1>💬 Chat App</h1>
+                <span class="online">
+                    <span class="online-dot"></span>
+                    Online
+                </span>
+            </div>
+        </header>
+
+
+        <!-- Messages -->
+        <main id="chatBox" class="chat-box">
+            <!-- Messages will be added using JavaScript -->
+        </main>
+
+
+        <!-- Message Input -->
+        <form id="messageForm" class="message-form">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+
+            <button type="submit">
+                Send
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
